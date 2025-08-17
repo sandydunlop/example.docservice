@@ -45,7 +45,7 @@
 			<attribute name="gradle.buildServer" value="true"/>
 		</attributes>
 	</classpathentry>
-	<classpathentry kind="lib" path="/Users/sandy/.gradle/caches/modules-2/files-2.1/io.github.sandydunlop/markista/0.1.14/5324593a96573b85454fb118def07cf40c0be395/markista-0.1.14.jar" sourcepath="/Users/sandy/.gradle/caches/modules-2/files-2.1/io.github.sandydunlop/markista/0.1.14/9d5ef882b2a2e8f3f53cfabafe9474c80e508ae5/markista-0.1.14-sources.jar">
+	<classpathentry kind="lib" path="/Users/sandy/.m2/repository/io/github/sandydunlop/markista/0.1.18/markista-0.1.18.jar" sourcepath="/Users/sandy/.m2/repository/io/github/sandydunlop/markista/0.1.18/markista-0.1.18-sources.jar">
 		<attributes>
 			<attribute name="module" value="true"/>
 			<attribute name="gradle.buildServer" value="true"/>
