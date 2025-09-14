@@ -45,10 +45,13 @@
 			<attribute name="gradle.buildServer" value="true"/>
 		</attributes>
 	</classpathentry>
-	<classpathentry kind="lib" path="/Users/sandy/.m2/repository/io/github/sandydunlop/markista/0.1.18/markista-0.1.18.jar" sourcepath="/Users/sandy/.m2/repository/io/github/sandydunlop/markista/0.1.18/markista-0.1.18-sources.jar">
+	<classpathentry kind="lib" path="/Users/sandy/.m2/repository/io/github/sandydunlop/markista/0.2.2/markista-0.2.2.jar" sourcepath="/Users/sandy/.m2/repository/io/github/sandydunlop/markista/0.2.2/markista-0.2.2-sources.jar">
 		<attributes>
 			<attribute name="module" value="true"/>
 			<attribute name="gradle.buildServer" value="true"/>
+			<attribute name="groupId" value="io.github.sandydunlop"/>
+			<attribute name="artifactId" value="markista"/>
+			<attribute name="version" value="0.2.2"/>
 		</attributes>
 	</classpathentry>
 	<classpathentry kind="output" path="bin"/>
